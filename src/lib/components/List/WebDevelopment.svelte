@@ -75,6 +75,14 @@
     {@render entry("https://www.svgrepo.com/", "Repo of Open-Liscensed SVG Vector Images and Icons", [], $cardStyle, $divLink)}
     {@render entry("https://svgl.app/", "More SVGs specifically for Brands", [], $cardStyle, $divLink)}
     {@render entry("https://incompetech.com/music/royalty-free/music.html", "Royalty-Free Music", [], $cardStyle, $divLink)}
+    <LOL heading="Typeface Resources">
+      <Entry 
+        href="https://fontalternatives.com/"
+        text="Alternatives to Premium Fonts"
+        cardStyle={$cardStyle}
+        divLink={$divLink}
+      />
+    </LOL>
   </LOL>
   <LOL heading="Placeholder Content">
     {@render entry("https://loremipsum.io/ultimate-list-of-lorem-ipsum-generators", "List of Placeholder text generators", [], $cardStyle, $divLink)}
