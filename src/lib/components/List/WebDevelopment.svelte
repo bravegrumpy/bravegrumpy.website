@@ -2,7 +2,7 @@
   import Section from '$lib/components/Section.svelte';
   import Heading from "$lib/components/List/ListHeadingInteractive.svelte"
   import LOL, { entry } from '$lib/components/List/ListOfLinks.svelte';
-  import Entry from "$lib/components/List/ListEntry.svelte";
+  import Entry, { type entryInputs} from "$lib/components/List/ListEntry.svelte";
 
   import { showDebug } from '$lib/stores';
 
@@ -18,6 +18,44 @@
 
 // TODO: #337 Finish debugging this new convex approach
 // TODO: #338 implement the convex approach throughout `List`.
+
+
+const astroFontSources: entryInputs[] = [
+  {
+    href: "https://fonts.google.com",
+    text: "Google Fonts",
+    cardStyle: $cardStyle,
+    divLink: $divLink,
+    after: "Does collect data"
+  },
+  {
+    href: "https://fontsource.org",
+    text: "Fontsource",
+    cardStyle: $cardStyle,
+    divLink: $divLink,
+    after: "Typical Google Fonts Alternative"
+  },
+  {
+    href: "https://fonts.adobe.com/",
+    text: "Adobe",
+    cardStyle: $cardStyle,
+    divLink: $divLink,
+    after: "Likely Needs a Login"
+  },
+  {
+    href: "https://fonts.bunny.net",
+    text: "Bunny.net Fonts",
+    cardStyle: $cardStyle,
+    divLink: $divLink,
+  },
+  {
+    href: "https://fontshare.com",
+    text: "Font Share",
+    cardStyle: $cardStyle,
+    divLink: $divLink,
+  }
+];
+
 </script>
 
 
@@ -75,13 +113,24 @@
     {@render entry("https://www.svgrepo.com/", "Repo of Open-Liscensed SVG Vector Images and Icons", [], $cardStyle, $divLink)}
     {@render entry("https://svgl.app/", "More SVGs specifically for Brands", [], $cardStyle, $divLink)}
     {@render entry("https://incompetech.com/music/royalty-free/music.html", "Royalty-Free Music", [], $cardStyle, $divLink)}
-    <LOL heading="Typeface Resources">
+    <LOL section="Typeface Resources" text={fontContext}>
       <Entry 
         href="https://fontalternatives.com/"
         text="Alternatives to Premium Fonts"
         cardStyle={$cardStyle}
         divLink={$divLink}
       />
+      <LOL heading="Astro Compatable Aggregate Font Sources">
+      {#each astroFontSources as {href, text, cardStyle, divLink, after}}
+        <Entry
+          {href}
+          {text}
+          {cardStyle}
+          {divLink}
+          {after}
+        />
+      {/each}
+      </LOL>
     </LOL>
   </LOL>
   <LOL heading="Placeholder Content">
@@ -177,6 +226,10 @@
     However, resources for true 3D, will be under the Blender section or a 3D tools section,
     depending on relevancy.
   </p>
+{/snippet}
+
+{#snippet fontContext()}
+ <p class="description">Finding the right font. There are lots of aggregated font sources, but some are still propietary.</p>
 {/snippet}
 
 {#snippet curl()}

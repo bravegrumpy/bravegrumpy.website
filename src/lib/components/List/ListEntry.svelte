@@ -19,26 +19,28 @@ List Entry component
 
     import type { HTMLLiAttributes } from "svelte/elements";
 
-    interface Props extends HTMLLiAttributes {
-        /** href for link */
-        href: string;
-        /** the "text" for the link */
-        text: string;
-        /** an array that renders an &lt;ul&gt; */
-        sublist?: Array<string | Snippet>;
-        /** is the link styled as a "card"? */
-        cardStyle?: boolean;
-        /** Using a &lt;div&gt; instead of an `anchor` */
-        divLink?: boolean;
-        /** any other children */
-        children?: Snippet;
-        /** text directly after link */
-        after?: string;
-        /** true: removes `rel="noopener noreferrer nofollow"` and `target="_blank"` */
-        local?: boolean;
-        /** does this &lt;li&gt; include a link? Default: true */
-        lnk?: boolean;
+    export type entryInputs = {
+      /** href for link */
+      href: string;
+      /** the "text" for the link */
+      text: string;
+      /** an array that renders an &lt;ul&gt; */
+      sublist?: Array<string | Snippet>;
+      /** is the link styled as a "card"? */
+      cardStyle?: boolean;
+      /** Using a &lt;div&gt; instead of an `anchor` */
+      divLink?: boolean;
+      /** any other children */
+      children?: Snippet;
+      /** true: removes `rel="noopener noreferrer nofollow"` and `target="_blank"` */
+      after?: string;
+      /** true: removes `rel="noopener noreferrer nofollow"` and `target="_blank"` */
+      local?: boolean;
+      /** does this &lt;li&gt; include a link? Default: true */
+      lnk?: boolean;
     }
+    
+    interface Props extends HTMLLiAttributes, entryInputs {};
 
     let { 
         href, 

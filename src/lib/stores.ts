@@ -3,7 +3,7 @@ import { derived, writable } from 'svelte/store';
 export const theme = writable('system');
 
 // Links Page
-export let cardStyle = writable<boolean>(false);
+export let cardStyle = writable<boolean>(true);
 export let divLink = writable<boolean>(false);
 export let showStyleOption = writable<boolean>(false);
 export let isHeadingInteractive = writable<boolean>(false);
