@@ -1,5 +1,6 @@
 <script>
   import { page } from '$app/stores';
+  import { browser } from '$app/environment';
 
   import Article from '$lib/components/Article.svelte';
   import Section from '$lib/components/Section.svelte';
@@ -53,6 +54,7 @@
       className="self-center mb-[25px] hover:hue-rotate-15 "
     />
   </Section>
+  {#if browser}
   <ul style:display="none">
     <li>Origin: {$page.url.origin}</li>
     <li>HostName: {$page.url.hostname}</li>
@@ -60,6 +62,7 @@
     <li>PathName: {$page.url.pathname}</li>
     <li>Searh Parameters: {$page.url.searchParams}</li>
   </ul>
+  {/if}
 
   <UnderConstruction
     text=""
