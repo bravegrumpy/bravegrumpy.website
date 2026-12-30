@@ -1,0 +1,52 @@
+{
+  "Request": {
+    "URL": "https://development-content-db-convex.bravegrumpy.com",
+    "Method": "GET",
+    "Path": "/",
+    "Protocol": "HTTP/1.1",
+    "Headers": {
+      "Host": "development-content-db-convex.bravegrumpy.com",
+      "User-Agent": "curl/8.8.0",
+      "Accept": "*/*"
+    }
+  },
+  "Response": {
+    "URL": "https://development-content-db-convex.bravegrumpy.com/",
+    "StatusCode": 200,
+    "StatusText": "OK",
+    "Protocol": "HTTP/1.1",
+    "Headers": {
+      "Content-Type": "text/html",
+      "Content-Length": "16878",
+      "Connection": "keep-alive",
+      "Date": "Wed, 30 Dec 2026 10:05:11 GMT",
+      "access-control-allow-origin": "*",
+      "Link": "<./_app/immutable/assets/globals.tYR2h9V-.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/NavButton.b99PbmYr.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/Settings.ONc05JZI.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/Main.BnAp0Ygz.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/0.DtNp8oCe.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/Section.DUEhJx4r.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/Article.OmcBesy3.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/Aside.Crha4W6r.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/assets/UnderConstruction.D2A9McB1.css>; rel=\"preload\"; as=\"style\"; nopush, <./_app/immutable/entry/start.Ti4hIvhE.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BLbqt2-f.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BxB17jcZ.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BSGy0WLr.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/JfTThpIr.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CjbC_Cq5.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/entry/app.Cj8O-fEB.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BE2I8H2t.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/zyTN-rHg.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CEl88V4a.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/r1O8NMim.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/_4hX-ith.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CnwxudH7.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/DIs1UQ6Y.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/nodes/0.CJ4dwGph.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/Bk_RZ91N.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/i1labMSg.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BD8W84MB.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CkAuHlFV.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CBceapGD.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BF09tgeQ.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BsxCcTJn.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/fH-ARDWG.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/yOx-N7kW.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/C4w1lt2F.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CbHpdiNE.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BrJR6tLd.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BkCq6xB-.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/DL12sUAn.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/WhpeioxD.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/DdZse_BF.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BoOEta7y.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/DnjYb1Cy.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BbFaiRQi.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/emPj_tvz.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BTowlbBs.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CYDqEG6N.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/CORnwX4l.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/Ub5zAoG0.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/nodes/13.Doo9NZXD.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/DzeOgb6J.js>; rel=\"modulepreload\"; nopush, <./_app/immutable/chunks/BmaJW1Uk.js>; rel=\"modulepreload\"; nopush",
+      "Set-Cookie": "visited=true; Path=/; HttpOnly; Secure; SameSite=Lax",
+      "x-sveltekit-page": "true",
+      "ETag": "\"q0uqn2\"",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 d5906adfff127262fd3b731ede1244e2.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "ATL58-P5",
+      "Alt-Svc": "h3=\":443\"; ma=86400",
+      "X-Amz-Cf-Id": "R3LisDngbEhXO3O4uOWmf4UoyXhrqXOATJxkCUKpwOIc5kuj_SJfYA=="
+    },
+    "RemoteAddress": "18.164.78.27",
+    "RemotePort": 443,
+    "LocalAddress": "192.168.86.27",
+    "LocalPort": 53030,
+    "ContentType": "text/html",
+    "RedirectURL": null,
+    "Size": {
+      "Headers": 4115,
+      "Body": 16878
+    },
+    "Timing": {
+      "DNSLookup": 0.044964,
+      "Connect": 0.068440,
+      "TLSHandshake": 0.141769,
+      "FirstByte": 0.911252,
+      "Total": 0.912272
+    }
+  }
+}
