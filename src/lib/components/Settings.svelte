@@ -57,13 +57,16 @@
 </script>
 
 <script module>
-    function getBrowser(uA: any) {
-        if ( uA.indexOf('Chrome') != -1) {
-            return 'Chrome'
-        } else if (uA.indexOf('Firefox') != -1) {
-            return 'Firefox'
-        } else {
-            return 'OTHER'
+    type Browser = 'Chrome' | 'Firefox' | 'Safari' | 'OTHER';
+    function getBrowser(uA: string | undefined | null ): Browser {
+        if (!uA) return 'OTHER';
+        switch (true) {
+            case uA.includes('Chrome') :
+                return 'Chrome';
+            case uA.includes('Firefox'):
+                return 'Firefox';
+            default:
+                return 'OTHER'
         }
     }
 
